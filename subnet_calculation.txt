@@ -1,0 +1,28 @@
+
+IP Subnetting & Network Planning Calculations
+
+Base Network: 192.168.10.0/24
+
+IT Department:
+Required Hosts: 30
+Chosen CIDR: /26
+Total Hosts: 64
+Usable Hosts: 62
+Network Address: 192.168.10.0
+Broadcast Address: 192.168.10.63
+
+HR Department:
+Required Hosts: 20
+Chosen CIDR: /27
+Total Hosts: 32
+Usable Hosts: 30
+Network Address: 192.168.10.64
+Broadcast Address: 192.168.10.95
+
+Admin Department:
+Required Hosts: 10
+Chosen CIDR: /28
+Total Hosts: 16
+Usable Hosts: 14
+Network Address: 192.168.10.96
+Broadcast Address: 192.168.10.111
